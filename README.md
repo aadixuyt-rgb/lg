@@ -1,7 +1,10 @@
-# LG Debug (Fabric 1.21.4)
+# LG Inventory (Fabric 1.21.4)
 
-Zapisuje w tle, co mody wysyłają do serwera (kliknięcia w ekwipunek z informacją, który mod je wysłał), zmiany w ekwipunku, ekrany, wiadomości z serwera, wejścia i rozłączenia. Log zostaje w pamięci także po wyrzuceniu z serwera.
+Zapis i przywracanie układu ekwipunku, na podstawie BK-Inventory (MIT).
 
-**U** kopiuje log do schowka i zapisuje go w `config/lg_log.txt`.
+- **Ctrl+I** - zapisuje cały układ (w otwartym ekwipunku: tylko najechany slot).
+- **U** - przywraca układ (bez Ctrl). Działa z zamkniętym i otwartym ekwipunkiem.
 
-Pobranie: **Actions** -> ostatni build -> **Artifacts** -> `lg-mod`. Wrzuć `.jar` do `mods` z Fabric API.
+Zasady przywracania: gdy układ jest już dobry, nie robi żadnych kliknięć; gdy nic nie zapisano, też nic nie klika; klika jeden raz na tick; niczego nie wyrzuca i nie startuje z przedmiotem na kursorze.
+
+Pobranie: **Actions** -> ostatni build -> **Artifacts** -> `lg-mod`. Wrzuć `.jar` do `mods` z Fabric API i **usuń oryginalny BK-Inventory**.

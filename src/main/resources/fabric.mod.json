@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
   "id": "lg",
-  "version": "1.1.0",
-  "name": "LG Debug",
-  "description": "Zapisuje, co mody wysylaja do serwera i co dzieje sie z ekwipunkiem. U kopiuje log do schowka.",
+  "version": "2.0.0",
+  "name": "LG Inventory",
+  "description": "Zapis i przywracanie ukladu ekwipunku. U przywraca, Ctrl+I zapisuje.",
+  "license": "MIT",
   "environment": "client",
   "entrypoints": { "client": ["pl.lg.LgClient"] },
   "mixins": ["lg.mixins.json"],
