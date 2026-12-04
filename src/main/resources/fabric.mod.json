@@ -1,11 +1,12 @@
 {
   "schemaVersion": 1,
   "id": "lg",
-  "version": "1.0.0",
-  "name": "LG Eq",
-  "description": "Pod klawiszem U wysyla puste klikniecie w ekwipunek, nic nie podnosi.",
+  "version": "1.1.0",
+  "name": "LG Debug",
+  "description": "Zapisuje, co mody wysylaja do serwera i co dzieje sie z ekwipunkiem. U kopiuje log do schowka.",
   "environment": "client",
   "entrypoints": { "client": ["pl.lg.LgClient"] },
+  "mixins": ["lg.mixins.json"],
   "depends": {
     "fabricloader": ">=0.16.0",
     "minecraft": "1.21.4",
