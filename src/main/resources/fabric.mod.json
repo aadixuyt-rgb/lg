@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "lg",
+  "version": "1.0.0",
+  "name": "LG Eq",
+  "description": "Pod klawiszem U wysyla puste klikniecie w ekwipunek, nic nie podnosi.",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.lg.LgClient"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
